@@ -8,7 +8,7 @@ const Services = () => {
         <div className="pt-20 pb-24 bg-gray-50 min-h-screen">
             <div className="bg-dark text-white py-16 mb-16">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4">Our Services</h1>
+                    <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4 text-white">Our Services</h1>
                     <p className="text-xl text-gray-400">Comprehensive welding and fabrication solutions</p>
                 </div>
             </div>

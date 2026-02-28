@@ -35,7 +35,7 @@ const Enquiry = () => {
         <div className="pt-20 pb-24 bg-gray-50 min-h-screen">
             <div className="bg-dark text-white py-16 mb-16">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4">Enquiry Form</h1>
+                    <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4 text-white">Enquiry Form</h1>
                     <p className="text-xl text-gray-400">Get a free quotation for your requirements</p>
                 </div>
             </div>

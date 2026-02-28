@@ -7,7 +7,7 @@ const About = () => {
         <div className="pt-20">
             <div className="bg-dark text-white py-16">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4">About Us</h1>
+                    <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4 text-white">About Us</h1>
                     <p className="text-xl text-gray-400">Your trusted partner in premium welding and fabrication</p>
                 </div>
             </div>
