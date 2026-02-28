@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Hammer } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -21,9 +22,7 @@ const Navbar = () => {
                 <div className="flex justify-between h-20">
                     <div className="flex items-center">
                         <Link to="/" className="flex items-center gap-2">
-                            <div className="bg-primary p-2 rounded-lg">
-                                <Hammer className="text-white" size={24} />
-                            </div>
+                            <img src={logo} alt="Shree Bhaveshwari Logo" className="w-12 h-12 md:w-14 md:h-14 object-contain rounded-md" />
                             <div>
                                 <span className="font-heading font-bold text-xl md:text-2xl text-dark block leading-tight">Shree Bhaveshwari</span>
                                 <span className="font-body text-xs text-primary font-semibold tracking-wider uppercase">Welding Workshop</span>

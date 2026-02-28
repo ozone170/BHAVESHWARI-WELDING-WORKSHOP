@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, MessageCircle, Hammer } from 'lucide-react';
+import { MapPin, Phone, MessageCircle } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Footer = () => {
     return (
@@ -9,10 +10,8 @@ const Footer = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                     {/* Brand Info */}
                     <div>
-                        <div className="flex items-center gap-2 mb-6">
-                            <div className="bg-primary p-2 rounded-lg">
-                                <Hammer className="text-white" size={24} />
-                            </div>
+                        <div className="flex items-center gap-3 mb-6">
+                            <img src={logo} alt="Shree Bhaveshwari Logo" className="w-14 h-14 object-contain rounded-lg p-1 bg-white" />
                             <div>
                                 <span className="font-heading font-bold text-xl text-white block leading-tight">Shree Bhaveshwari</span>
                                 <span className="font-body text-xs text-primary font-semibold tracking-wider uppercase">Welding Workshop</span>
