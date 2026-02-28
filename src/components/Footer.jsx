@@ -59,11 +59,11 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center gap-3">
                                 <Phone className="text-primary shrink-0" size={20} />
-                                <a href="tel:919999999999" className="text-gray-400 hover:text-white transition-colors">+91 99999 99999</a>
+                                <a href="tel:919742105525" className="text-gray-400 hover:text-white transition-colors">+91 97421 05525</a>
                             </li>
                             <li className="flex items-center gap-3">
                                 <MessageCircle className="text-primary shrink-0" size={20} />
-                                <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">WhatsApp Enquiry</a>
+                                <a href="https://wa.me/919742105525" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">WhatsApp Enquiry</a>
                             </li>
                         </ul>
                     </div>

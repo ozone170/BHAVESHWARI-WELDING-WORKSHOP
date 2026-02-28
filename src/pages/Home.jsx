@@ -28,13 +28,13 @@ const Home = () => {
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <a
-                            href="tel:919999999999"
+                            href="tel:919742105525"
                             className="bg-primary hover:bg-red-800 text-white px-8 py-3.5 rounded-lg font-semibold text-lg transition-all hover:-translate-y-1 shadow-lg"
                         >
                             Call Now
                         </a>
                         <a
-                            href="https://wa.me/919999999999"
+                            href="https://wa.me/919742105525"
                             target="_blank"
                             rel="noreferrer"
                             className="bg-green-500 hover:bg-green-600 text-white px-8 py-3.5 rounded-lg font-semibold text-lg transition-all hover:-translate-y-1 shadow-lg border-2 border-green-500"
@@ -141,12 +141,12 @@ const Home = () => {
                                     </div>
                                     <div>
                                         <h4 className="font-bold text-dark">Phone</h4>
-                                        <a href="tel:919999999999" className="text-gray-600 hover:text-primary transition-colors">+91 99999 99999</a>
+                                        <a href="tel:919742105525" className="text-gray-600 hover:text-primary transition-colors">+91 97421 05525</a>
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-4 mt-6">
                                     <a
-                                        href="https://wa.me/919999999999"
+                                        href="https://wa.me/919742105525"
                                         target="_blank"
                                         rel="noreferrer"
                                         className="inline-flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-bold transition-all shadow-md w-full sm:w-auto"

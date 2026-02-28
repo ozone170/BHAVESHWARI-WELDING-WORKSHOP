@@ -37,15 +37,15 @@ const Navbar = () => {
                                 key={link.name}
                                 to={link.path}
                                 className={`${location.pathname === link.path
-                                        ? 'text-primary border-b-2 border-primary'
-                                        : 'text-gray-600 hover:text-primary transition-colors'
+                                    ? 'text-primary border-b-2 border-primary'
+                                    : 'text-gray-600 hover:text-primary transition-colors'
                                     } font-medium py-2`}
                             >
                                 {link.name}
                             </Link>
                         ))}
                         <a
-                            href="tel:919999999999"
+                            href="tel:919742105525"
                             className="bg-primary hover:bg-red-800 text-white px-5 py-2.5 rounded-lg font-semibold transition-colors"
                         >
                             Call Now
@@ -72,8 +72,8 @@ const Navbar = () => {
                                 key={link.name}
                                 to={link.path}
                                 className={`${location.pathname === link.path
-                                        ? 'bg-red-50 text-primary border-l-4 border-primary'
-                                        : 'text-gray-600 hover:bg-gray-50 hover:text-primary'
+                                    ? 'bg-red-50 text-primary border-l-4 border-primary'
+                                    : 'text-gray-600 hover:bg-gray-50 hover:text-primary'
                                     } block px-3 py-3 rounded-r-md text-base font-medium`}
                                 onClick={() => setIsOpen(false)}
                             >

@@ -2,7 +2,7 @@ import React from 'react';
 import { Phone, MessageCircle } from 'lucide-react';
 
 const ContactButtons = () => {
-    const phoneNumber = "919999999999";
+    const phoneNumber = "919742105525";
 
     return (
         <>
